@@ -6,6 +6,19 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { HelmetProvider } from "react-helmet-async";
 
+// Google Analytics 4
+const GA_MEASUREMENT_ID = 'G-9CQ7F659X5';
+
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+  window.dataLayer.push(arguments);
+}
+
+window.gtag = gtag;
+
+gtag('js', new Date());
+gtag('config', GA_MEASUREMENT_ID);
 
 
 
