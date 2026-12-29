@@ -19,6 +19,8 @@ import CookiePolicy from "./components/CookiePolicy";
 import CareerPage from "./components/CareerPage"; 
 import Package from "./components/Package";
 import  ServicesStartup  from "./components/ServicesStartup";
+import Blog from "./components/blog";
+
 
 
 
@@ -45,6 +47,7 @@ function App() {
         <Route path="/why-fkode" element={<WhyChooseFKode />} />
         <Route path="/industries" element={<Industries />} />
                 <Route path="/industries" element={<Industries />} />
+        <Route path="/blog" element={<Blog />} />
 
         <Route path="/founder" element={<Founder />} />
         <Route path="/testimonials" element={<Testimonials />} />
