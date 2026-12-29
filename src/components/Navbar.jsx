@@ -177,6 +177,8 @@ export default function Navbar() {
           <NavLink to="/why-fkode" className={linkStyles}>Why FKode</NavLink>
           
           <NavLink to="/industries" className={linkStyles}>Industries</NavLink>
+                    <NavLink to="/blog" className={linkClass}>Blogs</NavLink>
+
           <NavLink to="/career" className={linkStyles}>Career</NavLink>
                     <NavLink to="/package" className={linkStyles}>Package</NavLink>
 
@@ -293,6 +295,12 @@ export default function Navbar() {
           className="text-left text-4xl font-black uppercase text-slate-900 tracking-tighter"
         >
         industries
+        </button>
+         <button 
+          onClick={() => { navigate("/blog"); setIsMobileMenuOpen(false); }} 
+          className="text-left text-4xl font-black uppercase text-slate-900 tracking-tighter"
+        >
+        Blogs
         </button>
 
 <button 
