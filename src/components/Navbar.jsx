@@ -177,7 +177,7 @@ export default function Navbar() {
           <NavLink to="/why-fkode" className={linkStyles}>Why FKode</NavLink>
           
           <NavLink to="/industries" className={linkStyles}>Industries</NavLink>
-                    <NavLink to="/blog" className={linkClass}>Blogs</NavLink>
+                    <NavLink to="/blog" className={linkStyles}>Blogs</NavLink>
 
           <NavLink to="/career" className={linkStyles}>Career</NavLink>
                     <NavLink to="/package" className={linkStyles}>Package</NavLink>
