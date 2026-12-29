@@ -174,7 +174,6 @@ export default function Navbar() {
             </AnimatePresence>
           </div>
 
-          <NavLink to="/why-fkode" className={linkStyles}>Why FKode</NavLink>
           
           <NavLink to="/industries" className={linkStyles}>Industries</NavLink>
                     <NavLink to="/blog" className={linkStyles}>Blogs</NavLink>
